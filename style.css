@@ -1,0 +1,392 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fa;
+    color:#222;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-link{
+    margin-left:15px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#111,#343a40);
+    color:#fff;
+    padding:80px 0;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:700;
+    line-height:1.2;
+}
+
+.hero p{
+    font-size:18px;
+    color:#dcdcdc;
+}
+
+.hero .btn{
+    padding:12px 30px;
+    font-size:18px;
+    border-radius:30px;
+}
+
+.hero-image{
+    width:100%;
+    max-width:550px;
+    border-radius:15px;
+}
+/* =========================
+   BOOKING SECTION
+========================= */
+
+#booking{
+    padding:80px 0;
+}
+
+#booking h2{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+#booking p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+#booking form{
+    background:#ffffff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.form-control,
+.form-select{
+    padding:12px;
+}
+
+textarea{
+    resize:none;
+}
+/* =========================
+   SERVICES
+========================= */
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.list-group-item{
+    border:none;
+}
+/* =========================
+   PRICE TABLE
+========================= */
+
+table{
+    background:#ffffff;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+table th{
+    font-size:18px;
+}
+
+table td{
+    vertical-align:middle;
+}
+/* =========================
+   FEATURED CARS
+========================= */
+
+.card-img-top{
+    height:220px;
+    object-fit:cover;
+}
+
+.card h4{
+    font-weight:700;
+}
+
+.card h5{
+    font-weight:700;
+}
+/* WHY CHOOSE US */
+
+.bg-dark h2{
+    font-weight:700;
+}
+
+.bg-dark p{
+    color:#dcdcdc;
+}
+
+.bg-dark h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+/* =========================
+   CUSTOMER REVIEWS
+========================= */
+
+#reviews .card{
+    border-radius:15px;
+}
+
+#reviews h5{
+    color:#ffc107;
+    font-weight:700;
+}
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#1b1b1b;
+}
+
+footer h3,
+footer h4{
+    color:#ffc107;
+    margin-bottom:20px;
+}
+
+.footer-link{
+    color:white;
+    text-decoration:none;
+    display:block;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.footer-link:hover{
+    color:#ffc107;
+    padding-left:5px;
+}
+
+footer p{
+    color:#ddd;
+}
+
+/* =========================
+   CARS PAGE
+========================= */
+
+.card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-img-top{
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body h4{
+    font-weight: 700;
+}
+
+.card-body p{
+    color: #666;
+}
+
+.card-body h5{
+    font-weight: 700;
+}
+
+.btn-dark{
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+/* =========================
+   ABOUT PAGE
+========================= */
+
+section h2{
+    font-weight: 700;
+}
+
+section p{
+    line-height: 1.8;
+}
+
+.bg-light .shadow{
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.bg-light .shadow:hover{
+    transform: translateY(-8px);
+}
+
+.rounded{
+    border-radius: 15px !important;
+}
+
+.text-warning{
+    font-weight: bold;
+}
+
+footer .footer-link{
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+footer .footer-link:hover{
+    color: gold;
+    padding-left: 5px;
+}
+/* =========================
+   CONTACT PAGE
+========================= */
+
+form{
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.form-control{
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.form-control:focus{
+    box-shadow: none;
+    border-color: #ffc107;
+}
+
+.btn-warning{
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+
+.shadow{
+    border-radius: 15px;
+}
+
+.shadow p{
+    margin-bottom: 18px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 992px){
+
+    .hero h1{
+        font-size: 40px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .card-img-top{
+        height: 200px;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .hero{
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    .hero h1{
+        font-size: 32px;
+    }
+
+    .hero p{
+        font-size: 16px;
+    }
+
+    .navbar-nav{
+        text-align: center;
+    }
+
+    footer{
+        text-align: center;
+    }
+
+    .card-img-top{
+        height: 180px;
+    }
+
+}
+
+@media (max-width: 576px){
+
+    .hero h1{
+        font-size: 28px;
+    }
+
+    .hero p{
+        font-size: 15px;
+    }
+
+    .btn{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .card-img-top{
+        height: 170px;
+    }
+
+}

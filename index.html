@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RentAcar Car Rental</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR START ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            🚗 RentAcar
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="cars.html">Cars</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- ================= NAVBAR END ================= -->
+
+
+<!-- ================= HERO START ================= -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <h1>Premium Car Rental For Every Journey</h1>
+
+                <p class="mt-3">
+                    Rent modern, safe and affordable cars for business trips,
+                    family vacations and daily travel.
+                </p>
+
+                <a href="#booking" class="btn btn-warning btn-lg mt-3">
+                    Book Now
+                </a>
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+
+                <!-- Multimedia -->
+                <img src="car.jpg"
+                     class="img-fluid hero-image"
+                     alt="Luxury Car">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= HERO END ================= -->
+ <!-- ================= BOOKING SECTION START ================= -->
+
+<section id="booking" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Book Your Car</h2>
+            <p>Fill out the form below to reserve your favorite car.</p>
+        </div>
+
+        <form>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" placeholder="01XXXXXXXXX" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Select Car</label>
+                    <select class="form-select">
+                        <option>BMW 5 Series</option>
+                        <option>Mercedes-Benz C-Class</option>
+                        <option>Audi A6</option>
+                        <option>Toyota Camry</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Pickup Date</label>
+                    <input type="date" class="form-control">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Return Date</label>
+                    <input type="date" class="form-control">
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label">Special Request</label>
+                    <textarea class="form-control" rows="4" placeholder="Write your request..."></textarea>
+                </div>
+
+                <div class="col-12 text-center">
+                    <button class="btn btn-warning btn-lg">
+                        Book Now
+                    </button>
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ================= BOOKING SECTION END ================= -->
+ <!-- ================= SERVICES START ================= -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Our Services</h2>
+            <p>We provide premium car rental services.</p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card shadow p-4 text-center h-100">
+                    <h4>🚗 Daily Rental</h4>
+
+                    <ul class="list-group list-group-flush mt-3">
+                        <li class="list-group-item">Affordable Price</li>
+                        <li class="list-group-item">Unlimited Mileage</li>
+                        <li class="list-group-item">24/7 Support</li>
+                    </ul>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow p-4 text-center h-100">
+                    <h4>💼 Business Trip</h4>
+
+                    <ul class="list-group list-group-flush mt-3">
+                        <li class="list-group-item">Luxury Cars</li>
+                        <li class="list-group-item">Professional Service</li>
+                        <li class="list-group-item">Airport Pickup</li>
+                    </ul>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow p-4 text-center h-100">
+                    <h4>👨‍👩‍👧 Family Tour</h4>
+
+                    <ul class="list-group list-group-flush mt-3">
+                        <li class="list-group-item">SUV Available</li>
+                        <li class="list-group-item">Safe Journey</li>
+                        <li class="list-group-item">Best Comfort</li>
+                    </ul>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SERVICES END ================= -->
+ <!-- ================= PRICE TABLE START ================= -->
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Rental Price List</h2>
+            <p>Choose your favorite car at the best price.</p>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-hover text-center align-middle">
+
+                <thead class="table-dark">
+
+                    <tr>
+                        <th>Car Model</th>
+                        <th>Category</th>
+                        <th>Seats</th>
+                        <th>Price / Day</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>BMW 5 Series</td>
+                        <td>Luxury Sedan</td>
+                        <td>5</td>
+                        <td>$120</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mercedes-Benz C-Class</td>
+                        <td>Luxury Sedan</td>
+                        <td>5</td>
+                        <td>$110</td>
+                    </tr>
+
+                    <tr>
+                        <td>Audi A6</td>
+                        <td>Executive Sedan</td>
+                        <td>5</td>
+                        <td>$115</td>
+                    </tr>
+
+                    <tr>
+                        <td>Toyota Camry</td>
+                        <td>Standard Sedan</td>
+                        <td>5</td>
+                        <td>$80</td>
+                    </tr>
+
+                    <tr>
+                        <td>Toyota Land Cruiser</td>
+                        <td>SUV</td>
+                        <td>7</td>
+                        <td>$180</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= PRICE TABLE END ================= -->
+ <!-- ================= FEATURED CARS START ================= -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Featured Cars</h2>
+            <p>Our most popular rental cars.</p>
+        </div>
+
+        <div class="row g-4">
+            
+
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="bmw.jpg" class="card-img-top" alt="BMW 5 series">
+
+                    <div class="card-body text-center">
+
+                        <h4>BMW 5 Series</h4>
+
+                        <p>Luxury Sedan with premium comfort.</p>
+
+                        <h5 class="text-warning">$120 / Day</h5>
+
+                        <a href="#booking" class="btn btn-dark mt-2">
+                            Book Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="mercedes.jpg" class="card-img-top" alt="Mercedes">
+
+                    <div class="card-body text-center">
+
+                        <h4>Mercedes C-Class</h4>
+
+                        <p>Elegant design with modern features.</p>
+
+                        <h5 class="text-warning">$110 / Day</h5>
+
+                        <a href="#booking" class="btn btn-dark mt-2">
+                            Book Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="audi.jpg" class="card-img-top" alt="Audi">
+
+                    <div class="card-body text-center">
+
+                        <h4>Audi A6</h4>
+
+                        <p>Perfect for business and family trips.</p>
+
+                        <h5 class="text-warning">$115 / Day</h5>
+
+                        <a href="#booking" class="btn btn-dark mt-2">
+                            Book Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED CARS END ================= -->
+ <!-- ================= WHY CHOOSE US START ================= -->
+
+<section class="py-5 bg-dark text-white">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Why Choose RentAcar?</h2>
+            <p>We provide the best car rental experience.</p>
+        </div>
+
+        <div class="row text-center">
+
+            <div class="col-md-3">
+                <h1>🚗</h1>
+                <h4>50+ Cars</h4>
+                <p>Luxury and economy cars available.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>💰</h1>
+                <h4>Best Price</h4>
+                <p>Affordable daily rental packages.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>🕒</h1>
+                <h4>24/7 Support</h4>
+                <p>Customer support anytime.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>⭐</h1>
+                <h4>Top Rated</h4>
+                <p>Trusted by thousands of customers.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WHY CHOOSE US END ================= -->
+ <!-- ================= CUSTOMER REVIEWS START ================= -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Customer Reviews</h2>
+            <p>See what our happy customers say.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+                    <div class="card-body text-center">
+                        <h4>⭐⭐⭐⭐⭐</h4>
+                        <p>"Excellent service and very clean cars. Highly recommended!"</p>
+                        <h5>- John Smith</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+                    <div class="card-body text-center">
+                        <h4>⭐⭐⭐⭐⭐</h4>
+                        <p>"Booking was easy and the car was in perfect condition."</p>
+                        <h5>- Sarah Johnson</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+                    <div class="card-body text-center">
+                        <h4>⭐⭐⭐⭐⭐</h4>
+                        <p>"Affordable prices with excellent customer support."</p>
+                        <h5>- David Brown</h5>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CUSTOMER REVIEWS END ================= -->
+ <!-- ================= FOOTER START ================= -->
+
+<footer class="bg-dark text-white pt-5 pb-3">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+
+                <h3>🚗 RentAcar</h3>
+
+                <p>
+                    RentAcar offers premium, affordable and reliable
+                    car rental services for business trips, vacations
+                    and daily travel.
+                </p>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <h4>Quick Links</h4>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#" class="footer-link">Home</a></li>
+                    <li><a href="#booking" class="footer-link">Booking</a></li>
+                    <li><a href="#" class="footer-link">Cars</a></li>
+                    <li><a href="#" class="footer-link">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <h4>Contact</h4>
+
+<p>📍 350 Fifth Avenue, New York, USA</p>
+<p>📞 +1 (212) 555-1234</p>
+<p>✉ contact@driveease.com</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+
+            <p class="mb-0">
+                © 2026 RentAcar. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ================= FOOTER END ================= -->
